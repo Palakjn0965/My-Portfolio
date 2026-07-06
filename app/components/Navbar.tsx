@@ -189,8 +189,9 @@ export default function Navbar() {
 
           {/* ── Desktop CTA ── */}
           <a
-            href="#contact"
-            onClick={(e) => { e.preventDefault(); scrollTo("#contact"); }}
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=palakjn9879@gmail.com"
+            target="_blank"
+            rel="noopener noreferrer"
             className="hidden md:inline-flex items-center gap-2 px-5 py-2 rounded font-mono text-[13px] tracking-wide transition-all duration-300 btn-neon-cyan"
           >
             <span className="w-1.5 h-1.5 rounded-full bg-[#00f5ff] animate-pulse" />
@@ -306,8 +307,10 @@ export default function Navbar() {
             {/* Mobile CTA */}
             <div className="mt-4 pt-4" style={{ borderTop: "1px solid rgba(255,255,255,0.06)" }}>
               <a
-                href="#contact"
-                onClick={(e) => { e.preventDefault(); scrollTo("#contact"); }}
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=palakjn9879@gmail.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => setDrawerOpen(false)}
                 className="btn-neon-cyan flex items-center justify-center gap-2 w-full py-3 rounded font-mono text-sm tracking-wide"
                 style={{
                   transitionDelay: drawerOpen ? "200ms" : "0ms",

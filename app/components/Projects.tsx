@@ -25,7 +25,7 @@ const PROJECTS = [
       </svg>
     ),
   },
-  
+
   {
     id:       "autonomousdev",
     name:     "AutonomousDev",
@@ -364,7 +364,7 @@ export default function Projects() {
           <p className="font-mono text-xs" style={{ color: "rgba(153,153,170,0.6)" }}>
             More projects on{" "}
             <a
-              href="https://github.com"
+              href="https://github.com/Palakjn0965"
               target="_blank"
               rel="noopener noreferrer"
               style={{ color: "#00f5ff", textDecoration: "none", borderBottom: "1px solid rgba(0,245,255,0.3)" }}

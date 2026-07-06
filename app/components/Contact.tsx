@@ -370,11 +370,11 @@ export default function Contact() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <GlassInput
                     id="name" label="Name" value={form.name}
-                    onChange={setField("name")} placeholder="Ravi Kishan"
+                    onChange={setField("name")} placeholder="Palak"
                   />
                   <GlassInput
                     id="email" label="Email" type="email" value={form.email}
-                    onChange={setField("email")} placeholder="Ravikishan871@gmail.com"
+                    onChange={setField("email")} placeholder="palak871@gmail.com"
                   />
                 </div>
 
