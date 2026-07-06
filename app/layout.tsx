@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import { SpeedInsights } from '@vercel/speed-insights/next';
 
 export const metadata: Metadata = {
   title: "Palak Jain — AI Engineer & Builder",
@@ -27,6 +28,8 @@ export default function RootLayout({
     <html lang="en" className="scroll-smooth">
       <body className="antialiased" style={{ background: "#0a0a0f", color: "#e8e8f0", overflowX: "hidden" }}>
         {children}
+
+        <SpeedInsights />
       </body>
     </html>
   );
