@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { SpeedInsights } from '@vercel/speed-insights/next';
+import { Analytics } from '@vercel/analytics/react';
 
 export const metadata: Metadata = {
   title: "Palak Jain — AI Engineer & Builder",
@@ -30,6 +31,7 @@ export default function RootLayout({
         {children}
 
         <SpeedInsights />
+        <Analytics />
       </body>
     </html>
   );
